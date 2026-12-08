@@ -45,14 +45,14 @@ All files are in the top folder. Run the numbered scripts from a working folder 
 
 | Script | What it does | Paper |
 |---|---|---|
-| `01_prepare_subwindow.py` | 17–26 February MoltGraph sub-window | Sec. 3.1, App. Tables |
+| `01_prepare_subwindow.py` | 17–26 February MoltGraph sub-window | Sec. 3.1, appendix tables |
 | `02_prepare_houji.py` | converts the Hou & Ji edge list | Sec. 3.1 |
 | `03_prepare_bluesky.py` | builds the Bluesky network from the collector's output | Sec. 3.1 |
-| `10_run_algorithms.py` | all algorithms, three network versions, seeds, null models, resolution sweep, consensus clustering | Table 4, Figs. 2, 5 |
-| `11_run_robustness_lfr.py` | hub removal, edge resampling, fixed-k checks, LFR benchmark (MoltGraph) | Fig. 4, Fig. 5, App. |
+| `10_run_algorithms.py` | all algorithms, three network versions, seeds, null models, resolution sweep, consensus clustering | Table 4, Fig. 3b–c, appendix |
+| `11_run_robustness_lfr.py` | hub removal, edge resampling, fixed-k checks, LFR benchmark (MoltGraph) | Figs. 3a and 4, appendix |
 | `20_save_null_graphs.py` | randomised networks for the block-model null | Table 5 |
-| `21_fit_block_models.py` | degree-corrected, nested and planted-partition block models (graph-tool environment) | Table 5, Fig. 3 |
-| `22_block_model_summary.py` | groups, edges inside groups, η², description-length advantage | Table 5, Fig. 3 |
+| `21_fit_block_models.py` | degree-corrected, nested and planted-partition block models (graph-tool environment) | Table 5, Fig. 2 |
+| `22_block_model_summary.py` | groups, edges inside groups, η², description-length advantage | Table 5, Fig. 2 |
 | `30_weekly.py` | weekly networks and continuity of communities | Sec. 4.1 |
 | `31_density_matched.py` | Bluesky thinned to MoltGraph's mean degree | Table 4 |
 | `32_snowball_bias.py` | direction of snowball-sampling bias, tested on MoltGraph | App. A |
