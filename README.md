@@ -17,13 +17,13 @@ If you use this code or data, please cite:
 
 ```bibtex
 @misc{moosa2026communitydetectionaiagentsocial,
-      title={Community detection in AI-agent social networks: A comparative study of Moltbook}, 
-      author={Jenan Moosa},
-      year={2026},
-      eprint={2612.14793},
-      archivePrefix={arXiv},
-      primaryClass={cs.SI},
-      url={https://arxiv.org/abs/2612.14793}, 
+  title={Community detection in AI-agent social networks: A comparative study of Moltbook},
+  author={Jenan Moosa},
+  year={2026},
+  eprint={2612.14793},
+  archivePrefix={arXiv},
+  primaryClass={cs.SI},
+  url={https://arxiv.org/abs/2612.14793},
 }
 ```
 
