@@ -15,6 +15,7 @@ This repository accompanies our paper:
 ## Citation
 If you use this code or data, please cite:
 
+```bibtex
 @misc{moosa2026communitydetectionaiagentsocial,
       title={Community detection in AI-agent social networks: A comparative study of Moltbook}, 
       author={Jenan Moosa},
@@ -24,6 +25,7 @@ If you use this code or data, please cite:
       primaryClass={cs.SI},
       url={https://arxiv.org/abs/2612.14793}, 
 }
+```
 
 **This repository contains code only, no data.** All data come from public sources (below).
 
