@@ -9,7 +9,6 @@ The paper compares ten community detection algorithms on two Moltbook reply netw
 [![arXiv](https://img.shields.io/badge/arXiv-2612.14793-b31b1b.svg)](https://doi.org/10.48550/arXiv.2612.14793)
 
 ## Paper
-This repository accompanies our paper:
 **[Community detection in AI-agent social networks: A comparative study of Moltbook.](https://doi.org/10.48550/arXiv.2612.14793)**
 
 ## Citation
