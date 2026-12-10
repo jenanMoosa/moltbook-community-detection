@@ -6,6 +6,25 @@ Code for the paper
 
 The paper compares ten community detection algorithms on two Moltbook reply networks (AI agents) and a Bluesky reply network (humans) from the same 30 days, 28 January to 27 February 2026. It tests the communities against degree-preserving null models, across random seeds, on benchmark networks calibrated to Moltbook, and against stochastic block models.
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.14793-b31b1b.svg)](https://doi.org/10.48550/arXiv.2612.14793)
+
+## Paper
+This repository accompanies our paper:
+**[Community detection in AI-agent social networks: A comparative study of Moltbook.](https://doi.org/10.48550/arXiv.2612.14793)**
+
+## Citation
+If you use this code or data, please cite:
+
+@misc{moosa2026communitydetectionaiagentsocial,
+      title={Community detection in AI-agent social networks: A comparative study of Moltbook}, 
+      author={Jenan Moosa},
+      year={2026},
+      eprint={2612.14793},
+      archivePrefix={arXiv},
+      primaryClass={cs.SI},
+      url={https://arxiv.org/abs/2612.14793}, 
+}
+
 **This repository contains code only, no data.** All data come from public sources (below).
 
 ## Data
